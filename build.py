@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Baut site/index.html aus quelle/ und sketches/. Braucht nur Python 3."""
+"""Baut docs/index.html aus quelle/ und sketches/. Braucht nur Python 3."""
 import base64, json
 from pathlib import Path
 
@@ -26,6 +26,6 @@ for marke, wert in {
 }.items():
     assert marke in seite, marke
     seite = seite.replace(marke, wert)
-(R / "site").mkdir(exist_ok=True)
-(R / "site" / "index.html").write_text(seite, "utf-8")
-print(f"site/index.html: {len(seite) // 1024} KB, {len(codes)} Sketches")
+(R / "docs").mkdir(exist_ok=True)
+(R / "docs" / "index.html").write_text(seite, "utf-8")
+print(f"docs/index.html: {len(seite) // 1024} KB, {len(codes)} Sketches")

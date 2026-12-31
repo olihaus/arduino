@@ -6,18 +6,18 @@ Interaktiver Lernkurs für den Arduino Uno: zwei Grundlagen-Kapitel zu Strom und
 
 | Ordner | Inhalt |
 | --- | --- |
-| `site/` | Fertige Website, wird von Netlify ausgeliefert |
+| `docs/` | Fertige Website, wird von GitHub Pages ausgeliefert |
 | `sketches/` | Die zehn Programme, direkt in der Arduino IDE zu öffnen |
 | `quelle/` | Seitenvorlage, Erklärtexte (`lehre.js`) und Bilder |
-| `build.py` | Baut `site/index.html` neu |
+| `build.py` | Baut `docs/index.html` neu |
 
 ## Ändern
 
 1. Texte in `quelle/` oder Code in `sketches/` anpassen.
 2. `python3 build.py` ausführen.
-3. Alles committen, auch `site/index.html`, und pushen.
+3. Alles committen, auch `docs/index.html`, und pushen.
 
-Netlify braucht keinen Build-Befehl, das Verzeichnis `site` steht in `netlify.toml`.
+GitHub Pages liefert den Ordner `docs/` vom Branch `main` aus: <https://olihaus.github.io/arduino/>
 
 ## Bildnachweis
 
